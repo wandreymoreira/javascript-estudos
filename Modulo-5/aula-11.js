@@ -7,5 +7,15 @@ const curso = {
     modulos: ["Fundamentos", "Front-end", "projetos"]
 };
 
+curso.tecnologias[1] = "Sass";
+curso.tecnologias.push("React");
+
+
 console.log(curso);
+console.log(curso.tecnologias[0]);
+console.log(curso.tecnologias[1]);
+console.log(curso.modulos[2]);
+console.log(curso.tecnologias.length);
+
+
 
